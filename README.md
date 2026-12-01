@@ -1,190 +1,55 @@
-\# Linux Server Administration \& Infrastructure Automation
+# Linux Server Administration & Infrastructure Automation
 
+## Project Overview
 
+A Linux system administration lab project focused on server management, security, networking, web hosting and automation using Oracle Linux.
 
-\## Project Overview
+## Key Areas
 
+- Linux system administration and command-line operations
+- User, group and permission management
+- Process and resource monitoring
+- Network configuration and troubleshooting
+- DNF and RPM package management
+- SSH remote administration
+- systemd service management and system logs
+- Firewalld configuration
+- Disk and storage management
+- Nginx web server configuration
+- Bash scripting and cron automation
 
+## Project Structure
 
-This project documents Linux system administration and infrastructure management tasks performed in a lab environment.
-
-
-
-It covers essential Linux server operations, system monitoring, user and permission management, network configuration, service administration, security, web server deployment, and Bash automation.
-
-
-
-\## Project Objectives
-
-
-
-\- Understand Linux server architecture and administration.
-
-\- Manage users, groups, ownership, and file permissions.
-
-\- Monitor system resources and running processes.
-
-\- Configure and troubleshoot network connectivity.
-
-\- Manage software packages and system services.
-
-\- Administer SSH access and firewall rules.
-
-\- Review disk usage, partitions, and mounted filesystems.
-
-\- Deploy and manage an Nginx web server.
-
-\- Automate routine checks using Bash scripts and cron.
-
-
-
-\## Project Structure
-
-
-
-```text
-
-linux-server-administration-infrastructure-automation/
-
-│
-
-├── documentation/
-
-│   └── Linux-Server-Administration-Project-Report.docx
-
-│
-
-├── scripts/
-
-│
-
-├── configuration/
-
-│
-
-├── website/
-
-│
-
-└── screenshots/
-
-&#x20;   ├── server-baseline/
-
-&#x20;   ├── users-permissions/
-
-&#x20;   ├── networking/
-
-&#x20;   ├── packages/
-
-&#x20;   ├── ssh-services/
-
-&#x20;   ├── logs-firewall/
-
-&#x20;   ├── storage/
-
-&#x20;   ├── nginx/
-
-&#x20;   └── automation/
-
-```
-
-
-
-\## Technical Areas Covered
-
-
-
-| Area | Topics |
-
+| Folder | Purpose |
 |---|---|
+| `documentation/` | Project report and validation checklist |
+| `scripts/` | Bash administration and automation scripts |
+| `configuration/` | Firewall and Nginx configuration examples |
+| `website/` | Sample Nginx website |
+| `screenshots/` | Practical evidence from the Oracle Linux lab |
 
-| Linux Fundamentals | Architecture, kernel, shell, filesystem |
+## Automation Scripts
 
-| User Administration | Users, groups, ownership |
+| Script | Purpose |
+|---|---|
+| `server-health-check.sh` | Collect server health information |
+| `user-management.sh` | Create users and groups |
+| `service-check.sh` | Check important services |
+| `nginx-setup.sh` | Install and configure Nginx |
 
-| File Management | Directories, files, permissions |
+## Technologies
 
-| Process Management | ps, top, pgrep, process monitoring |
+Oracle Linux · Bash · DNF · RPM · SSH · systemd · firewalld · Nginx · Git · GitHub
 
-| Networking | IP, DNS, routes, ports, connectivity |
+## Documentation
 
-| Package Management | DNF, RPM and package operations |
+See the `documentation/` folder for the detailed project report and testing checklist.
 
-| SSH | Remote access, keys, SCP and SFTP |
+## Practical Evidence
 
-| Service Management | systemctl and service operations |
+Oracle Linux lab screenshots will be added to the `screenshots/` folder as practical tasks are verified.
 
-| Log Management | journalctl and system logs |
+## Project Status
 
-| Firewall | firewalld and firewall-cmd |
-
-| Storage | Disks, partitions, mounts and UUID |
-
-| Web Server | Nginx installation and configuration |
-
-| Automation | Bash scripts and cron jobs |
-
-| Security | Permissions, access control and SELinux |
-
-
-
-\## Automation
-
-
-
-The project includes a planned server health-check script to collect information about:
-
-
-
-\- Hostname and operating system
-
-\- System uptime
-
-\- CPU and memory usage
-
-\- Disk utilisation
-
-\- Network information
-
-\- Important service status
-
-
-
-Scripts and configurations will be documented with their testing status.
-
-
-
-\## Evidence and Documentation
-
-
-
-The `documentation/` folder contains the project report.
-
-
-
-The `screenshots/` folder is organised to hold genuine practical evidence from the lab environment.
-
-
-
-\## Environment
-
-
-
-The exact Linux distribution, version, and lab configuration should be recorded from the environment used for practical exercises.
-
-
-
-\## Project Status
-
-
-
-Documentation and GitHub portfolio organisation are in progress. Practical evidence and script validation will be added as they are confirmed.
-
-
-
-\## Disclaimer
-
-
-
-This is a personal learning and lab project. Configurations and scripts should be reviewed and tested in a suitable environment before production use.
+Repository documentation and starter scripts are uploaded. Practical execution evidence and script validation are pending.
 
