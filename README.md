@@ -1,55 +1,81 @@
+
 # Linux Server Administration & Infrastructure Automation
 
 ## Project Overview
 
-A Linux system administration lab project focused on server management, security, networking, web hosting and automation using Oracle Linux.
+This project documents Linux server administration and infrastructure management activities performed in a lab environment using Oracle Linux.
 
-## Key Areas
+The project covers server configuration, user and group administration, file permissions, network configuration, package management, service management, web hosting, security, and Bash automation.
 
-- Linux system administration and command-line operations
-- User, group and permission management
-- Process and resource monitoring
-- Network configuration and troubleshooting
-- DNF and RPM package management
-- SSH remote administration
-- systemd service management and system logs
-- Firewalld configuration
-- Disk and storage management
-- Nginx web server configuration
-- Bash scripting and cron automation
+## Project Objectives
+
+- Understand Linux server architecture and administration.
+- Manage users, groups, ownership, and file permissions.
+- Configure and troubleshoot network connectivity.
+- Manage software packages using DNF and RPM.
+- Administer SSH, system services, and system logs.
+- Configure firewall rules and review storage.
+- Deploy and manage an Nginx web server.
+- Develop Bash scripts for system administration and monitoring.
+
+## Technologies
+
+- Oracle Linux
+- Bash Shell Scripting
+- DNF and RPM
+- SSH
+- systemd and journalctl
+- firewalld
+- Nginx
+- Git and GitHub
 
 ## Project Structure
 
-| Folder | Purpose |
-|---|---|
-| `documentation/` | Project report and validation checklist |
-| `scripts/` | Bash administration and automation scripts |
-| `configuration/` | Firewall and Nginx configuration examples |
-| `website/` | Sample Nginx website |
-| `screenshots/` | Practical evidence from the Oracle Linux lab |
+- `documentation/` – Project report and validation document
+- `scripts/` – Bash automation scripts
+- `configuration/` – Nginx and firewall configuration examples
+- `website/` – Sample website files
+- `screenshots/` – Practical evidence from the lab
+
+## Practical Evidence
+
+### 1. Server Baseline
+
+![Server Information](screenshots/server-baseline/server-information.png)
+
+![Hostname Configuration](screenshots/server-baseline/hostnamectl%20output.jpg)
+
+### 2. User and Group Management
+
+![User and Group Management](screenshots/users-permissions/user-group-management.png)
+
+### 3. Network Configuration
+
+![Network Configuration](screenshots/networking/network-configuration.png)
+
+### 4. Package Management
+
+![Package Management](screenshots/packages/package-management.png)
 
 ## Automation Scripts
 
 | Script | Purpose |
 |---|---|
-| `server-health-check.sh` | Collect server health information |
-| `user-management.sh` | Create users and groups |
-| `service-check.sh` | Check important services |
-| `nginx-setup.sh` | Install and configure Nginx |
+| `server-health-check.sh` | Collects basic server health information |
+| `user-management.sh` | Demonstrates user management tasks |
+| `service-check.sh` | Checks service status |
+| `nginx-setup.sh` | Provides an Nginx setup workflow |
 
-## Technologies
-
-Oracle Linux · Bash · DNF · RPM · SSH · systemd · firewalld · Nginx · Git · GitHub
+Review scripts and adapt environment-specific settings before running them.
 
 ## Documentation
 
-See the `documentation/` folder for the detailed project report and testing checklist.
+See the `documentation/` folder for the full project report and testing and validation plan.
 
-## Practical Evidence
+## Important Note
 
-Oracle Linux lab screenshots will be added to the `screenshots/` folder as practical tasks are verified.
+This repository contains project documentation, configuration examples, scripts, and selected lab screenshots. Actual execution and validation should be confirmed against the lab environment before treating any task as production-tested.
 
-## Project Status
+## Author
 
-Repository documentation and starter scripts are uploaded. Practical execution evidence and script validation are pending.
-
+Beenamoni Ajay
